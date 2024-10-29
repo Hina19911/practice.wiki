@@ -1,10 +1,27 @@
- # Project Name
+ # Practice assignment 3
 Welcome to the project wiki!
 Table of Contents
 
-    [Overview](https://github.com/Hina19911/practice/wiki/_new#overview)
-    [Features](https://github.com/Hina19911/practice/wiki/_new#features)
-    [Getting Started](https://github.com/Hina19911/practice/wiki/_new#getting-started)
-    [Usage](https://github.com/Hina19911/practice/wiki/_new#usage)
-    [Contributing](https://github.com/Hina19911/practice/wiki/_new#contributing)
-    [License](https://github.com/Hina19911/practice/wiki/_new#license)
+   # Example headings
+
+## Sample Section
+
+A heading containing characters not allowed in fragments, UTF-8 characters, two consecutive spaces between the first and second words, and formatting.
+
+## good morning# 
+
+##yesss``
+
+## This heading is not unique in the file
+
+TEXT 2
+
+# Links to the example headings above
+
+Link to the sample section: [Link Text](#sample-section).
+
+Link to the helpful section: [Link Text](#thisll--be-a-helpful-section-about-the-greek-letter-Θ).
+
+Link to the first non-unique section: [Link Text](#this-heading-is-not-unique-in-the-file).
+
+Link to the second non-unique section: [Link Text](#this-heading-is-not-unique-in-the-file-1).
